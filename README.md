@@ -1,16 +1,16 @@
 # LabL
 
+Task Manager z listą bieżących zadań i archiwum. Zmiany są zapisywane w `todos.json` przez lokalne API.
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.43.
 
-## Development server
+## Uruchomienie lokalne
 
-To start a local development server, run:
+1. Zainstaluj zależności poleceniem `npm ci`.
+2. Uruchom API poleceniem `npm run api`. Lista zadań jest dostępna pod `http://localhost:55419/todos`.
+3. W drugim terminalu uruchom `npm start -- --port 56419` i otwórz `http://localhost:56419`.
 
-```bash
-ng serve
-```
-
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Jeśli port `56419` jest niedostępny, uruchom Angulara poleceniem `npm start -- --port 56431` i otwórz `http://localhost:56431`. Port API pozostaje `55419`.
 
 ## Code scaffolding
 

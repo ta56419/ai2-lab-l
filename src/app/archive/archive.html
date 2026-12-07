@@ -1,0 +1,16 @@
+<h2>Archiwum</h2>
+
+@if (error) {
+  <p role="alert">{{ error }}</p>
+}
+
+<ul>
+  @for (task of tasks; track task.id) {
+    <li>
+      <span>{{ task.title }} @if (task.deadline) { ({{ task.deadline }}) }</span>
+      <button type="button" (click)="delete(task)" [disabled]="busy">Usuń</button>
+    </li>
+  } @empty {
+    <li>Archiwum jest puste.</li>
+  }
+</ul>

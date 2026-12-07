@@ -1,0 +1,18 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "title": "Przygotować projekt Angular",
+      "deadline": "2030-01-01",
+      "completed": false,
+      "archived": false
+    },
+    {
+      "id": 2,
+      "title": "Sprawdzić działanie API",
+      "deadline": "2030-01-02",
+      "completed": false,
+      "archived": false
+    }
+  ]
+}
